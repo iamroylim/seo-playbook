@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="SEO 完整实战闭环：从关键词到 Money Page 复利">
+  <defs>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#E2E8F0" opacity="0.7" />
+    </pattern>
+    <filter id="shadow" x="-4%" y="-6%" width="108%" height="118%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#000000" flood-opacity="0.06" />
+    </filter>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748B" />
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669" />
+    </marker>
+    <marker id="arr-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48" />
+    </marker>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4F46E5" />
+    </marker>
+    <marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284C7" />
+    </marker>
+    <clipPath id="c01-0"><rect x="40" y="198" width="170" height="148" rx="12" /></clipPath>
+    <clipPath id="c01-1"><rect x="230" y="198" width="170" height="148" rx="12" /></clipPath>
+    <clipPath id="c01-2"><rect x="420" y="198" width="170" height="148" rx="12" /></clipPath>
+    <clipPath id="c01-3"><rect x="610" y="198" width="170" height="148" rx="12" /></clipPath>
+    <clipPath id="c01-4"><rect x="800" y="198" width="170" height="148" rx="12" /></clipPath>
+    <clipPath id="c01-5"><rect x="990" y="198" width="170" height="148" rx="12" /></clipPath>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="1200" height="675" rx="18" fill="#F8FAFC" />
+  <rect x="0" y="0" width="1200" height="675" rx="18" fill="url(#dotgrid)" />
+  <rect x="1" y="1" width="1198" height="673" rx="17" fill="none" stroke="#E2E8F0" stroke-width="1.5" />
+
+  <!-- Header -->
+  <rect x="40" y="24" width="152" height="26" rx="13" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1" />
+  <text x="116" y="41" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#4F46E5">SEO PLAYBOOK · 01</text>
+
+  <text x="206" y="44" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="22" font-weight="800" fill="#0F172A">SEO 完整实战闭环：从关键词到 Money Page 复利</text>
+  <text x="40" y="72" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13.5" font-weight="500" fill="#475569">不是“写完即止”的内容流水线，而是以注册与付费为终点的双闭环增长系统</text>
+
+  <rect x="1030" y="24" width="130" height="26" rx="13" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+  <text x="1095" y="41" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#64748B">seo-playbook</text>
+  <line x1="40" y1="86" x2="1160" y2="86" stroke="#E2E8F0" stroke-width="1" />
+
+  <!-- Growth Feedback Arc (aligned card 06 center x=1075 -> card 03 center x=505) -->
+  <path d="M 1075 196 C 1075 110, 505 110, 505 192" fill="none" stroke="#059669" stroke-width="2.4" stroke-dasharray="7 5" marker-end="url(#arr-emerald)" />
+  <rect x="556" y="114" width="468" height="32" rx="16" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+  <text x="790" y="134" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#065F46">赢家放大环：赚钱的 Money Page → 精修 + 内链烘托 + 资产吸链 + 多语言</text>
+
+  <g filter="url(#shadow)">
+    <rect x="40" y="198" width="170" height="148" rx="12" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.5" />
+    <rect x="40" y="198" width="170" height="7" fill="#4F46E5" clip-path="url(#c01-0)" />
+  </g>
+  <rect x="54" y="220" width="34" height="22" rx="6" fill="#EEF2FF" />
+  <text x="71" y="235" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="800" fill="#4F46E5">01</text>
+  <text x="96" y="236" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">词簇调研</text>
+  <line x1="54" y1="255" x2="196" y2="255" stroke="#E2E8F0" stroke-width="1" />
+  <text x="54" y="287" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#334155">• 需求 × 竞争 × 转化</text>
+  <text x="54" y="319" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#64748B">• 主词唯一锁页防抢词</text>
+  <line x1="212" y1="272" x2="227" y2="272" stroke="#64748B" stroke-width="2" marker-end="url(#arr-muted)" />
+  <g filter="url(#shadow)">
+    <rect x="230" y="198" width="170" height="148" rx="12" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.5" />
+    <rect x="230" y="198" width="170" height="7" fill="#0284C7" clip-path="url(#c01-1)" />
+  </g>
+  <rect x="244" y="220" width="34" height="22" rx="6" fill="#F0F9FF" />
+  <text x="261" y="235" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="800" fill="#0284C7">02</text>
+  <text x="286" y="236" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">页型匹配</text>
+  <line x1="244" y1="255" x2="386" y2="255" stroke="#E2E8F0" stroke-width="1" />
+  <text x="244" y="287" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#334155">• 查美区 SERP Top 10</text>
+  <text x="244" y="319" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#64748B">• Tool 落地页 vs Blog</text>
+  <line x1="402" y1="272" x2="417" y2="272" stroke="#64748B" stroke-width="2" marker-end="url(#arr-muted)" />
+  <g filter="url(#shadow)">
+    <rect x="420" y="198" width="170" height="148" rx="12" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.5" />
+    <rect x="420" y="198" width="170" height="7" fill="#4F46E5" clip-path="url(#c01-2)" />
+  </g>
+  <rect x="434" y="220" width="34" height="22" rx="6" fill="#EEF2FF" />
+  <text x="451" y="235" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="800" fill="#4F46E5">03</text>
+  <text x="476" y="236" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">TDK &amp; 内容</text>
+  <line x1="434" y1="255" x2="576" y2="255" stroke="#E2E8F0" stroke-width="1" />
+  <text x="434" y="287" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#334155">• 70/30 先抄再超</text>
+  <text x="434" y="319" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#64748B">• 真实截图与 E-E-A-T</text>
+  <line x1="592" y1="272" x2="607" y2="272" stroke="#64748B" stroke-width="2" marker-end="url(#arr-muted)" />
+  <g filter="url(#shadow)">
+    <rect x="610" y="198" width="170" height="148" rx="12" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.5" />
+    <rect x="610" y="198" width="170" height="7" fill="#0284C7" clip-path="url(#c01-3)" />
+  </g>
+  <rect x="624" y="220" width="34" height="22" rx="6" fill="#F0F9FF" />
+  <text x="641" y="235" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="800" fill="#0284C7">04</text>
+  <text x="666" y="236" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">抓取与索引</text>
+  <line x1="624" y1="255" x2="766" y2="255" stroke="#E2E8F0" stroke-width="1" />
+  <text x="624" y="287" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#334155">• SSR 首包可读</text>
+  <text x="624" y="319" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#64748B">• Canonical · hreflang</text>
+  <line x1="782" y1="272" x2="797" y2="272" stroke="#64748B" stroke-width="2" marker-end="url(#arr-muted)" />
+  <g filter="url(#shadow)">
+    <rect x="800" y="198" width="170" height="148" rx="12" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.5" />
+    <rect x="800" y="198" width="170" height="7" fill="#D97706" clip-path="url(#c01-4)" />
+  </g>
+  <rect x="814" y="220" width="34" height="22" rx="6" fill="#FFFBEB" />
+  <text x="831" y="235" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="800" fill="#D97706">05</text>
+  <text x="856" y="236" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">按页归因</text>
+  <line x1="814" y1="255" x2="956" y2="255" stroke="#E2E8F0" stroke-width="1" />
+  <text x="814" y="287" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#334155">• GSC × GA4 双轨</text>
+  <text x="814" y="319" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#64748B">• 识别 P0 Money Page</text>
+  <line x1="972" y1="272" x2="987" y2="272" stroke="#64748B" stroke-width="2" marker-end="url(#arr-muted)" />
+  <g filter="url(#shadow)">
+    <rect x="990" y="198" width="170" height="148" rx="12" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.5" />
+    <rect x="990" y="198" width="170" height="7" fill="#059669" clip-path="url(#c01-5)" />
+  </g>
+  <rect x="1004" y="220" width="34" height="22" rx="6" fill="#ECFDF5" />
+  <text x="1021" y="235" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="800" fill="#059669">06</text>
+  <text x="1046" y="236" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">复利放大</text>
+  <line x1="1004" y1="255" x2="1146" y2="255" stroke="#E2E8F0" stroke-width="1" />
+  <text x="1004" y="287" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#334155">• 内链 + 可链接资产</text>
+  <text x="1004" y="319" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#64748B">• 拓展核心多语言前排</text>
+
+  <!-- Governance Loop Arc (aligned card 05 center x=885 -> card 01 center x=125) -->
+  <path d="M 885 348 C 885 434, 125 434, 125 352" fill="none" stroke="#E11D48" stroke-width="2.2" stroke-dasharray="6 5" marker-end="url(#arr-rose)" />
+  <rect x="155" y="396" width="700" height="32" rx="16" fill="#FFF1F2" stroke="#FECDD3" stroke-width="1.2" />
+  <text x="505" y="416" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#9F1239">治理纠偏环（成熟站 T+14~30）：无技术错仍 0 曝光 → 改文提质 / 301 合并 / 410 清退（新站前 90 天保护）</text>
+
+  <g filter="url(#shadow)">
+    <rect x="40" y="466" width="360" height="174" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+  </g>
+  <rect x="58" y="486" width="64" height="22" rx="6" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1" />
+  <text x="90" y="501" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#4F46E5">BASE A</text>
+  <text x="134" y="503" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">Technical SEO 工程基建</text>
+  <line x1="58" y1="522" x2="382" y2="522" stroke="#E2E8F0" stroke-width="1" />
+  <text x="58" y="555" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.8" font-weight="600" fill="#334155">✓ SSR 首包完整 HTML · 移动优先 CWV (CrUX p75)</text>
+  <text x="58" y="586" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.8" font-weight="500" fill="#64748B">✓ Fail-Closed Sitemap · 绝不封禁渲染 JS / CSS</text>
+  <rect x="58" y="606" width="324" height="20" rx="5" fill="#F1F5F9" />
+  <text x="220" y="620" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#64748B">工程底座 · 保障可抓取与可索引</text>
+  <g filter="url(#shadow)">
+    <rect x="420" y="466" width="360" height="174" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+  </g>
+  <rect x="438" y="486" width="64" height="22" rx="6" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1" />
+  <text x="470" y="501" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#0284C7">BASE B</text>
+  <text x="514" y="503" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">同域内链 &amp; 产品可链接资产</text>
+  <line x1="438" y1="522" x2="762" y2="522" stroke="#E2E8F0" stroke-width="1" />
+  <text x="438" y="555" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.8" font-weight="600" fill="#334155">✓ 同客群收口单一主域 · 新页 ≥3 内链 + 双向回链</text>
+  <text x="438" y="586" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.8" font-weight="500" fill="#64748B">✓ 免费工具 / 实测报告 / 开源模板自然吸链 · 零作弊</text>
+  <rect x="438" y="606" width="324" height="20" rx="5" fill="#F1F5F9" />
+  <text x="600" y="620" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#64748B">权重底座 · 复利积累站内外信号</text>
+  <g filter="url(#shadow)">
+    <rect x="800" y="466" width="360" height="174" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+  </g>
+  <rect x="818" y="486" width="64" height="22" rx="6" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1" />
+  <text x="850" y="501" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#059669">BASE C</text>
+  <text x="894" y="503" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">AI 搜索 &amp; GEO 工程兼容</text>
+  <line x1="818" y1="522" x2="1142" y2="522" stroke="#E2E8F0" stroke-width="1" />
+  <text x="818" y="555" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.8" font-weight="600" fill="#334155">✓ 开放 OAI-SearchBot / Perplexity / Claude 检索</text>
+  <text x="818" y="586" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.8" font-weight="500" fill="#64748B">✓ 高证据密度对比表 · GA4 单独追踪 AI Referral</text>
+  <rect x="818" y="606" width="324" height="20" rx="5" fill="#F1F5F9" />
+  <text x="980" y="620" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#64748B">增量底座 · 承接 AI 答案引擎引用</text>
+</svg>

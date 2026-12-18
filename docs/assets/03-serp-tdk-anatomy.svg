@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Google SERP 预览解剖 &amp; TDK 好坏实战对照">
+  <defs>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#E2E8F0" opacity="0.7" />
+    </pattern>
+    <filter id="shadow" x="-4%" y="-6%" width="108%" height="118%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#000000" flood-opacity="0.06" />
+    </filter>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748B" />
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669" />
+    </marker>
+    <marker id="arr-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48" />
+    </marker>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4F46E5" />
+    </marker>
+    <marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284C7" />
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="1200" height="675" rx="18" fill="#F8FAFC" />
+  <rect x="0" y="0" width="1200" height="675" rx="18" fill="url(#dotgrid)" />
+  <rect x="1" y="1" width="1198" height="673" rx="17" fill="none" stroke="#E2E8F0" stroke-width="1.5" />
+
+  <!-- Header -->
+  <rect x="40" y="24" width="152" height="26" rx="13" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1" />
+  <text x="116" y="41" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#4F46E5">SEO PLAYBOOK · 03</text>
+
+  <text x="206" y="44" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="22" font-weight="800" fill="#0F172A">Google SERP 预览解剖 &amp; TDK 好坏实战对照</text>
+  <text x="40" y="72" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13.5" font-weight="500" fill="#475569">在 600px 桌面参考宽内把主词、具体结果与品牌名讲透，避免被 Google 截断或改写</text>
+
+  <rect x="1030" y="24" width="130" height="26" rx="13" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+  <text x="1095" y="41" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#64748B">seo-playbook</text>
+  <line x1="40" y1="86" x2="1160" y2="86" stroke="#E2E8F0" stroke-width="1" />
+
+  <g filter="url(#shadow)">
+    <rect x="40" y="102" width="1120" height="224" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4" />
+  </g>
+  <text x="64" y="129" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#64748B">GOOGLE DESKTOP SERP ANATOMY</text>
+
+  <!-- 600px Truncation Ruler (centered pill at x=652) -->
+  <rect x="652" y="142" width="154" height="162" rx="8" fill="#FFF1F2" opacity="0.55" />
+  <line x1="652" y1="138" x2="652" y2="308" stroke="#E11D48" stroke-width="2" stroke-dasharray="5 4" />
+  <rect x="562" y="114" width="180" height="22" rx="11" fill="#FFF1F2" stroke="#FECDD3" stroke-width="1" />
+  <text x="652" y="129" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#9F1239">~600px (约 60 字符) 截断线</text>
+  <text x="729" y="218" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#E11D48">超出此宽度易被</text>
+  <text x="729" y="238" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#E11D48">Google 截断或改写</text>
+
+  <!-- Realistic SERP Result -->
+  <circle cx="80" cy="166" r="14" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1.2" />
+  <text x="80" y="171" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="800" fill="#4F46E5">A</text>
+  <text x="104" y="162" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Acme Studio</text>
+  <text x="104" y="179" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12" fill="#202124">https://www.example.com › studio › tools › ai-product-demo-video-generator</text>
+
+  <!-- Highlight box fitted tightly around Title -->
+  <rect x="62" y="192" width="498" height="36" rx="6" fill="#EEF2FF" opacity="0.6" />
+  <text x="68" y="218" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="21.5" font-weight="700" fill="#1A0DAB">AI Product Demo Video Generator | Acme Studio</text>
+
+  <text x="68" y="256" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="14" fill="#4D5156">Turn product screenshots and feature notes into a 60-second demo video</text>
+  <text x="68" y="278" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="14" fill="#4D5156">in 3 steps. Export 1080p with auto-captions, try free with no watermark.</text>
+
+  <!-- Right Callout Stack -->
+  <rect x="826" y="142" width="312" height="48" rx="10" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1.2" />
+  <text x="842" y="162" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.5" font-weight="800" fill="#075985">1. URL Slug（永久不变）</text>
+  <text x="842" y="180" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" fill="#475569">全小写英文连字符 · 紧贴主词 · 绝不带年份</text>
+
+  <rect x="826" y="199" width="312" height="48" rx="10" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1.2" />
+  <text x="842" y="219" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.5" font-weight="800" fill="#3730A3">2. Title（45 字符 · 完整不截断）</text>
+  <text x="842" y="237" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" fill="#475569">主词最靠前 + 英文竖线 | + 品牌名尾缀</text>
+
+  <rect x="826" y="256" width="312" height="48" rx="10" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+  <text x="842" y="276" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.5" font-weight="800" fill="#065F46">3. Description（143 字符 · 提 CTR）</text>
+  <text x="842" y="294" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" fill="#475569">1–2 句讲清具体结果 + 零门槛软 CTA</text>
+
+  <!-- Comparison Header -->
+  <rect x="40" y="346" width="160" height="34" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+  <text x="120" y="368" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#334155">页面类型</text>
+
+  <rect x="214" y="346" width="466" height="34" rx="8" fill="#FFF1F2" stroke="#FECDD3" stroke-width="1" />
+  <text x="447" y="368" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#9F1239">✕ 常见反例（容易截断、失焦或掉点击）</text>
+
+  <rect x="694" y="346" width="466" height="34" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1" />
+  <text x="927" y="368" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#065F46">✓ 推荐规范写法（直接套用）</text>
+
+  <!-- Row 1 -->
+  <g filter="url(#shadow)">
+    <rect x="40" y="392" width="160" height="76" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
+    <rect x="214" y="392" width="466" height="76" rx="10" fill="#FFFFFF" stroke="#FECDD3" stroke-width="1.2" />
+    <rect x="694" y="392" width="466" height="76" rx="10" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.2" />
+  </g>
+  <text x="120" y="424" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13.5" font-weight="800" fill="#0F172A">主品牌首页</text>
+  <text x="120" y="446" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#64748B">/</text>
+  <text x="230" y="423" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.8" font-weight="700" fill="#E11D48">Acme AI | The Future of Creativity</text>
+  <text x="230" y="447" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.2" font-weight="500" fill="#475569">问题：只有抽象口号、无品类词，非品牌用户看不懂你在卖什么</text>
+  <text x="710" y="423" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.8" font-weight="700" fill="#059669">Acme AI | AI Platform for Teams and Agents</text>
+  <text x="710" y="447" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.2" font-weight="500" fill="#475569">优势：品牌在前 + 一句话核心品类定位，兼顾品牌与品类词</text>
+
+  <!-- Row 2 -->
+  <g filter="url(#shadow)">
+    <rect x="40" y="478" width="160" height="76" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
+    <rect x="214" y="478" width="466" height="76" rx="10" fill="#FFFFFF" stroke="#FECDD3" stroke-width="1.2" />
+    <rect x="694" y="478" width="466" height="76" rx="10" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.2" />
+  </g>
+  <text x="120" y="510" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13.5" font-weight="800" fill="#0F172A">Tool / Feature</text>
+  <text x="120" y="532" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#64748B">/{prod}/tools/*</text>
+  <text x="230" y="509" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.8" font-weight="700" fill="#E11D48">Acme Studio — Free Best AI Demo Video Maker Online 2026</text>
+  <text x="230" y="533" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.2" font-weight="500" fill="#475569">问题：品牌抢前挤掉主词 + 超长截断 + 堆砌形容词 + 非统一分隔符</text>
+  <text x="710" y="509" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.8" font-weight="700" fill="#059669">AI Product Demo Video Generator | Acme Studio</text>
+  <text x="710" y="533" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.2" font-weight="500" fill="#475569">优势：标准 A | Brand 句式 · 主词靠前 · 45 字符清晰克制</text>
+
+  <!-- Row 3 -->
+  <g filter="url(#shadow)">
+    <rect x="40" y="564" width="160" height="76" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
+    <rect x="214" y="564" width="466" height="76" rx="10" fill="#FFFFFF" stroke="#FECDD3" stroke-width="1.2" />
+    <rect x="694" y="564" width="466" height="76" rx="10" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.2" />
+  </g>
+  <text x="120" y="596" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13.5" font-weight="800" fill="#0F172A">Alternative 博客</text>
+  <text x="120" y="618" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#64748B">/blog/{slug}/</text>
+  <text x="230" y="595" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.8" font-weight="700" fill="#E11D48">Tool-X Alternatives | Acme  (/blog/2026-tool-x-alt/)</text>
+  <text x="230" y="619" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.2" font-weight="500" fill="#475569">问题：年份写进 URL 跨年被迫改路由；Title 缺少对比数量与实测钩子</text>
+  <text x="710" y="595" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.8" font-weight="700" fill="#059669">10 Best Tool-X Alternatives (2026) · /blog/tool-x-alternatives/</text>
+  <text x="710" y="619" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.2" font-weight="500" fill="#475569">优势：年份进 Title 不进 Slug · 数字 + 年份直接拉升 SERP CTR</text>
+</svg>

@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="AI Overview 时代页面投入金字塔 &amp; SERP 决策树">
+  <defs>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#E2E8F0" opacity="0.7" />
+    </pattern>
+    <filter id="shadow" x="-4%" y="-6%" width="108%" height="118%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#000000" flood-opacity="0.06" />
+    </filter>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748B" />
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669" />
+    </marker>
+    <marker id="arr-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48" />
+    </marker>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4F46E5" />
+    </marker>
+    <marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284C7" />
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="1200" height="675" rx="18" fill="#F8FAFC" />
+  <rect x="0" y="0" width="1200" height="675" rx="18" fill="url(#dotgrid)" />
+  <rect x="1" y="1" width="1198" height="673" rx="17" fill="none" stroke="#E2E8F0" stroke-width="1.5" />
+
+  <!-- Header -->
+  <rect x="40" y="24" width="152" height="26" rx="13" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1" />
+  <text x="116" y="41" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#4F46E5">SEO PLAYBOOK · 05</text>
+
+  <text x="206" y="44" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="22" font-weight="800" fill="#0F172A">AI Overview 时代页面投入金字塔 &amp; SERP 决策树</text>
+  <text x="40" y="72" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13.5" font-weight="500" fill="#475569">越贴近行动与商业决策越抗零点击，越泛科普越容易被 AI 摘要截流</text>
+
+  <rect x="1030" y="24" width="130" height="26" rx="13" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+  <text x="1095" y="41" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#64748B">seo-playbook</text>
+  <line x1="40" y1="86" x2="1160" y2="86" stroke="#E2E8F0" stroke-width="1" />
+
+  <!-- Left: Pyramid -->
+  <g filter="url(#shadow)">
+    <rect x="40" y="102" width="688" height="432" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+  </g>
+  <text x="64" y="130" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">AI Overview 时代页面投入优先级金字塔</text>
+  <text x="64" y="150" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.2" fill="#64748B">底座最宽 = 优先把资源砸在底层骨架与高 ROI 工具页；顶层越窄 = 泛科普尽量少碰</text>
+
+  <polygon points="292,168 476,168 524,226 244,226" fill="#FFF1F2" stroke="#E11D48" stroke-width="1.8" stroke-linejoin="round" />
+  <text x="384" y="194" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13.5" font-weight="800" fill="#9F1239">P4 泛科普（少做）</text>
+  <text x="384" y="213" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#475569">What is / AIO 零点击重灾区</text>
+
+  <polygon points="237,234 531,234 580,296 188,296" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8" stroke-linejoin="round" />
+  <text x="384" y="262" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13.5" font-weight="800" fill="#92400E">P3 高商业意图博客 (/blog/)</text>
+  <text x="384" y="281" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#475569">Alternative &gt; Best &gt; Review &gt; Vs</text>
+
+  <polygon points="181,304 587,304 635,368 133,368" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.8" stroke-linejoin="round" />
+  <text x="384" y="333" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13.5" font-weight="800" fill="#075985">P2 高流量资产页</text>
+  <text x="384" y="352" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#475569">模板库 · 精选 Prompts · 结构化案例库</text>
+
+  <polygon points="126,376 642,376 681,442 87,442" fill="#ECFDF5" stroke="#059669" stroke-width="1.8" stroke-linejoin="round" />
+  <text x="384" y="406" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13.5" font-weight="800" fill="#065F46">P1 单点小工具页 (/{product}/tools/*)  ★ 最高 SEO ROI</text>
+  <text x="384" y="425" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#475569">AI 无法替用户点按钮 · Free Once 立即体验转化</text>
+
+  <polygon points="81,450 687,450 709,516 59,516" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.8" stroke-linejoin="round" />
+  <text x="384" y="480" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13.5" font-weight="800" fill="#3730A3">P0 产品骨架必备页（全站根基）</text>
+  <text x="384" y="499" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#475569">主首页 · 子产品支柱页 · 核心 Feature / Use Case · Pricing · 法务</text>
+
+  <!-- Right: SERP Top 10 Decision Tree -->
+  <g filter="url(#shadow)">
+    <rect x="748" y="102" width="412" height="432" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+  </g>
+  <text x="770" y="130" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">SERP Top 10 页型决定法</text>
+  <rect x="770" y="144" width="368" height="32" rx="8" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1" />
+  <text x="954" y="165" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#3730A3">挂美区 IP 搜主词 → 看第一页 Top 10 谁占多数</text>
+
+  <rect x="770" y="190" width="368" height="72" rx="10" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+  <text x="786" y="213" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.5" font-weight="800" fill="#065F46">▸ 产品 / 工具落地页占多数</text>
+  <text x="786" y="233" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">→ 建 /{product}/tools/ 或 /features/ 页</text>
+  <text x="786" y="252" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.2" font-weight="500" fill="#475569">首屏必须放可用交互组件，别写成纯博客</text>
+
+  <rect x="770" y="274" width="368" height="72" rx="10" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1.2" />
+  <text x="786" y="297" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.5" font-weight="800" fill="#075985">▸ 评测 / 榜单博客占多数</text>
+  <text x="786" y="317" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">→ 写 /blog/ Alternative · Best · Comparison</text>
+  <text x="786" y="336" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.2" font-weight="500" fill="#475569">配顶部对比表、核对日期价格与真实评测证据</text>
+
+  <rect x="770" y="358" width="368" height="72" rx="10" fill="#FFF1F2" stroke="#FECDD3" stroke-width="1.2" />
+  <text x="786" y="381" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.5" font-weight="800" fill="#9F1239">▸ 维基 / 巨型大站 / 论坛霸屏</text>
+  <text x="786" y="401" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">→ 直接绕开或拆细分场景长尾词</text>
+  <text x="786" y="420" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.2" font-weight="500" fill="#475569">切勿拿新站硬撞红海大词，改打低 DR 蓝海词</text>
+
+  <rect x="770" y="446" width="368" height="72" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.2" />
+  <text x="786" y="468" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.5" font-weight="800" fill="#0F172A">pSEO 四阶段放量闸门（严防薄内容）</text>
+  <text x="786" y="490" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#4F46E5">3–10 样板页 → 20–50 小批 → 抽检收录 → 扩量 / 刹车</text>
+  <text x="786" y="508" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.2" font-weight="500" fill="#64748B">数据不足维度直接跳过，绝不生成只换词的空壳页</text>
+
+  <!-- Bottom 10-module skeleton -->
+  <g filter="url(#shadow)">
+    <rect x="40" y="550" width="1120" height="92" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+  </g>
+  <text x="60" y="575" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13.5" font-weight="800" fill="#0F172A">高转化落地页（Feature / Tool）10 模块骨架</text>
+  <line x1="348" y1="563" x2="348" y2="577" stroke="#CBD5E1" stroke-width="1.5" />
+  <text x="364" y="575" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.2" fill="#64748B">上半屏马上能用 → 中腰差异卖点 + 3 步教程 → 下半屏口碑 / FAQ / 内链消除顾虑</text>
+  <rect x="60" y="589" width="98" height="38" rx="8" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1.1" />
+  <text x="109" y="612.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.8" font-weight="700" fill="#3730A3">1. Hero+工具</text>
+  <text x="163.5" y="612" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#64748B">→</text>
+  <rect x="169" y="589" width="98" height="38" rx="8" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1.1" />
+  <text x="218" y="612.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.8" font-weight="700" fill="#075985">2. 模板示例</text>
+  <text x="272.5" y="612" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#64748B">→</text>
+  <rect x="278" y="589" width="98" height="38" rx="8" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1.1" />
+  <text x="327" y="612.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.8" font-weight="700" fill="#075985">3. 应用场景</text>
+  <text x="381.5" y="612" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#64748B">→</text>
+  <rect x="387" y="589" width="98" height="38" rx="8" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1.1" />
+  <text x="436" y="612.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.8" font-weight="700" fill="#3730A3">4. 3 步教程</text>
+  <text x="490.5" y="612" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#64748B">→</text>
+  <rect x="496" y="589" width="98" height="38" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.1" />
+  <text x="545" y="612.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.8" font-weight="700" fill="#065F46">5. 差异卖点</text>
+  <text x="599.5" y="612" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#64748B">→</text>
+  <rect x="605" y="589" width="98" height="38" rx="8" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.1" />
+  <text x="654" y="612.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.8" font-weight="700" fill="#92400E">6. 定价入口</text>
+  <text x="708.5" y="612" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#64748B">→</text>
+  <rect x="714" y="589" width="98" height="38" rx="8" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.1" />
+  <text x="763" y="612.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.8" font-weight="700" fill="#92400E">7. 真实口碑</text>
+  <text x="817.5" y="612" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#64748B">→</text>
+  <rect x="823" y="589" width="98" height="38" rx="8" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1.1" />
+  <text x="872" y="612.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.8" font-weight="700" fill="#075985">8. 高频 FAQ</text>
+  <text x="926.5" y="612" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#64748B">→</text>
+  <rect x="932" y="589" width="98" height="38" rx="8" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1.1" />
+  <text x="981" y="612.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.8" font-weight="700" fill="#3730A3">9. 同类内链</text>
+  <text x="1035.5" y="612" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#64748B">→</text>
+  <rect x="1041" y="589" width="98" height="38" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.1" />
+  <text x="1090" y="612.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.8" font-weight="700" fill="#065F46">10. 底部 CTA</text>
+</svg>
