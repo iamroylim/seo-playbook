@@ -59,6 +59,20 @@
 
 ---
 
+## 用 Agent 处理具体页面
+
+配套的 [`$seo-playbook`](skills/seo-playbook/SKILL.md) 可以独立安装。在要使用它的项目目录运行以下命令，把路径换成本地手册仓库的位置。
+
+```bash
+npx skills add /path/to/seo-playbook --skill seo-playbook
+```
+
+提供产品能力、目标市场和已有页面，就可以直接问。
+
+> $seo-playbook 我们做美国英语市场，已有 /studio/tools/photo-to-video/。用户上传商品图后能预览短片，导出需订阅。photo to video maker、image to video 和 best image to video tools 应该建几页？请给出取舍、工具页 TDK 和横评文章提纲。
+
+也可以贴出对比表的 HTML 和转换后的 Markdown，让它检查价格、套餐与导出限制是否串列。
+
 ## 推荐阅读路线
 
 - **5 分钟建立全局框架**：读 `01` → `03`（第 2、3 节）
@@ -81,7 +95,7 @@
 SEO 规则与搜索产品持续演进。如果你在真实站点中发现本手册存在过时或偏差，欢迎携带 **示例 URL、核对日期与可复现证据** 提交 Issue 或 PR。
 
 - [x] 完整 SEO 实战手册（01–09 章 + 生产代码 + 模板 + 6 张浅色系 16:9 SVG 信息图）
-- [ ] 配套可安装 Agent Skill（`skills/seo-playbook/`，兼容 `npx skills add`）
+- [x] 配套可安装 [Agent Skill](skills/seo-playbook/SKILL.md)（兼容 `npx skills add`）
 - [ ] 英文版手册（`docs/en/`）
 
 ## License

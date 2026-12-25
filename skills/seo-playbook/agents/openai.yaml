@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEO Playbook"
+  short_description: "为出海产品规划关键词和页面，撰写 TDK、内容简报并验收 SEO 与 GEO"
+  default_prompt: "用 $seo-playbook 判断这个关键词应该由哪一页承接，给出可直接填写的 TDK、内容提纲和验证方法。"
