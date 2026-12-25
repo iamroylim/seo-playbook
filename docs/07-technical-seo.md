@@ -214,6 +214,81 @@ location ^~ /docs/ {
 > 1. **未翻译路径暂不放进西语 Sitemap 与 `hreflang`**，访问时 `302` 跳转到英文规范页 `/docs/getting-started/`（带页面顶部语言提示）；
 > 2. 若产品体验要求留在 `/es/docs/...` 兜底显示英文，则必须将 `<html lang="en">`、`<link rel="canonical">` 明确指向英文规范页并移除 `hreflang="es"`（或加 `noindex`），直到真正翻译完成再独立开放索引。
 
+### 2.6 语义化 HTML 表格（Technical GEO · 降低 AI 抽取错配）
+
+在传统搜索富摘要与 AI 答案引擎（GEO）并存的环境下，**产品对比表、价格表、参数表与实测数据表**是最高价值的抽取源。核心原则只有一句话：**把“视觉上看得懂的表格”，变成“机器也能明确识别行列关系的数据表”**，减少「产品名 ↔ 价格 / 能力 / 限制」错配。
+
+> **线上高频“半成品”盲区**：很多站点已经做到了横向滚动容器 + `<thead>` + `<th>` + `<tbody>`，但仍普遍漏掉 3 处关键语义——① 缺少 `<caption>`（标题只写在外部 `<h2>` 里未与表格绑定）；② 列头 `<th>` 缺 `scope="col"`；③ 首列产品名/属性名仍是普通 `<td>` 而非 `<th scope="row">`。
+
+**HTML 标签规范改造对照：**
+
+| 表格元素 | 常见低语义写法 | 推荐语义化写法 |
+|---|---|---|
+| 表格标题 | 外部 `<p><strong>`（未绑定表格） | `<caption>`（上方已有可见 `<h2>` 时可加 `.sr-only` 防视觉重复） |
+| 表头区域 | 普通 `<tr>` | `<thead><tr>` |
+| 列标题 | `<td><strong>` 或无属性 `<th>` | `<th scope="col">` |
+| 行标题（产品名 / 对比维度） | `<td>` 或 `<td><strong>` | `<th scope="row">` |
+| 数据主体区域 | 散落 `<tr>` | `<tbody>` |
+| 普通数据格 | `<td>` | `<td>` |
+
+**Before（仅靠样式让人眼看懂）vs After（原生 SSR + 完整语义，可直接作为 CMS / Markdown 表格组件输出模板）：**
+
+```html
+<!-- Before：缺少 thead / tbody / caption / scope，机器难以可靠绑定行列主体 -->
+<table>
+  <tr>
+    <td><strong>Tool</strong></td>
+    <td><strong>US Pricing</strong></td>
+    <td><strong>Export Limits</strong></td>
+  </tr>
+  <tr>
+    <td>Acme Workspace</td>
+    <td>Free; Pro $16/mo</td>
+    <td>PPTX included on free plan</td>
+  </tr>
+</table>
+```
+
+```html
+<!-- After：外层保留原生滚动容器，表格补齐 caption + thead/tbody + scope="col|row" -->
+<div class="table-scroll">
+  <table>
+    <caption class="sr-only">AI Presentation Makers Pricing and Export Comparison</caption>
+    <thead>
+      <tr>
+        <th scope="col">Tool</th>
+        <th scope="col">US Pricing</th>
+        <th scope="col">Export Limits</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Acme Workspace</th>
+        <td>Free; Pro $16/mo</td>
+        <td>PPTX included on free plan</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+```
+
+*(前端样式提示：通过 CSS 将 `th[scope="row"]` 的对齐与字重与现有视觉对齐，并用 `overflow-x: auto` 包裹原生 `<table>`，避免移动端把表格拆成无语义的 `<div>` 卡片导致行列关系丢失。)*
+
+**给研发的落地需求分级（可直接拆成 `Semantic HTML Table Optimization for GEO` 需求单）：**
+
+| 优先级 | 工程改造项 |
+|---|---|
+| **P0** | CMS 编辑器 / Markdown 渲染器支持表头行与表头列，自动输出 `<thead>`、`<tbody>`、`<th>` 及 `scope="col"` / `scope="row"`；首包 SSR/SSG HTML 包含完整表格数据 |
+| **P1** | 支持配置 `<caption>`；移动端保留原生 `<table>` DOM + 横向滚动；批量扫描存量对比文修正不规范表格；校验 HTML 转 Markdown 后表头与数据列精准对齐 |
+| **P2** | 含多层分组表头的复杂数据表支持 `id` + `headers` 关联（常规对比表尽量避免复杂 `colspan`/`rowspan`） |
+
+**4 条验收标准与灰度验证：**
+1. 关闭浏览器 JavaScript 后，首包 HTML 仍包含完整表格数据；
+2. 去掉全部 CSS 后，仍能清晰分辨列标题、行标题与对应数值；
+3. 经常见爬虫管线转成 Markdown 后，表头与每一行数据精准对应不串列；
+4. 改造前后页面视觉效果一致，移动端无撑破布局。
+- **推荐灰度范围**：优先挑一批高意图 `Best`、`Alternatives`、`VS` 文章先行改造，对照观察 AI 问答引擎的数据抽取准确率与品牌引用率变化，再全站推开。
+
 ---
 
 ## 3. 多产线页面收口与内容协作架构
